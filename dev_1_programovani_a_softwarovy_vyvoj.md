@@ -206,6 +206,41 @@ Architektury popsány v [otázce 1](dev_1_programovani_a_softwarovy_vyvoj.md#zá
   - nesdílí se DB
   - duplikace je akceptovatelná, když se sníží provázanost
 
+
+Architektonické styly: SOA vs. SBA vs. Microservices
+
+Tento přehled jednoduše popisuje rozdíly mezi třemi architektonickými přístupy na základě jejich velikosti, způsobu komunikace, správy dat a analogie z reálného světa.
+
+---
+
+**1. SOA (Service-Oriented Architecture) – „Korporátní gigant“**
+SOA vznikla na přelomu tisíciletí s cílem propojit obrovské, často starší podnikové systémy tak, aby spolu mohly vůbec mluvit.
+
+* **Velikost:** Služby jsou obvykle velmi rozsáhlé (např. celý fakturační nebo CRM systém).
+* **Komunikace:** Všechno teče přes obrovskou centrální křižovatku zvanou **ESB (Enterprise Service Bus)**. Ta zprávy překládá, transformuje a směruje. Je to chytré potrubí, ale pokud spadne ESB, spadne celá firma.
+* **Data:** Typicky sdílejí jednu obří, monolitickou databázi napříč celou architekturou.
+* **Analogie:** Velká nadnárodní korporace, kde veškerá komunikace mezi pobočkami musí jít přes zdlouhavé schvalování a překlady na centrále.
+
+---
+
+**2. SBA (Service-Based Architecture) – „Zlatá střední cesta“**
+SBA je často to, co lidé reálně postaví, když se snaží o mikroslužby, ale z technických nebo časových důvodů nechtějí jít do absolutního extrému. Je to praktický kompromis mezi velkým monolitem a drobnými mikroslužbami.
+
+* **Velikost:** Služby jsou větší (tzv. *„hrubozrnné“ – coarse-grained*). Rozdělují aplikaci podle logických domén (např. jedna služba pro Uživatele, druhá pro Objednávky, třetí pro Inventář).
+* **Komunikace:** Komunikují většinou napřímo přes jednoduché API, nepotřebují složitý centrální ESB.
+* **Data:** Velmi často **sdílejí jednu společnou databázi**. To usnadňuje transakce a správu dat, ale vytváří to silnou provázanost (*coupling*) – pokud jeden tým přetíží databázi, pocítí to i ostatní.
+* **Analogie:** Obchodní dům rozdělený na oddělení (pečivo, maso, elektro). Každé oddělení má svůj personál a funguje po svém, ale všichni sdílejí stejný centrální sklad a účtárnu.
+
+---
+
+**3. Microservices – „Nezávislý roj“**
+Architektura mikroslužeb žene rozdělení k dokonalosti (a složitosti), aby vývojové týmy mohly psát, testovat a nasazovat kód zcela nezávisle na komkoliv jiném.
+
+* **Velikost:** Služby jsou co nejmenší a dělají vždy jen jednu úzce specifikovanou věc (tzv. *„jemnozrnné“ – fine-grained*).
+* **Komunikace:** Komunikují napřímo, často asynchronně (pomocí zpráv/eventů) nebo přes lehká rozhraní (REST, gRPC).
+* **Data:** **Absolutní pravidlo:** Každá mikroslužba má svou **vlastní, oddělenou databázi**. Změna struktury tabulky v jedné službě tak nikdy nerozbije jinou službu.
+* **Analogie:** Tržiště s malými nezávislými stánky. Každý prodejce má své vlastní suroviny, vlastní kasu a sám si určuje, jak bude prodávat. Když jeden stánek zavře, ostatní nerušeně fungují dál.
+
 ## Technologie a jazyky vhodné pro frontend a backend vývoj (4/6)
 
 ### Frontend technologie
