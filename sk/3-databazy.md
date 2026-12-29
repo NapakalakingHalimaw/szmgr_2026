@@ -554,7 +554,7 @@ Transformačné pravidlá musia zachovať ekvivalenciu. Príklady:
 
 ## 14. Čo sa komisia reálne pýta (z reportov študentov 2016–2026)
 
-> Čísla otázky sa medzi rokmi a programami menia (objavuje sa ako 7S, 4C, SWE4, DEV2, „nově 4.“ a pod.), ale obsah je konzistentný: **„Databázy / Relačné databázy.“** Veľmi často to začína **porovnaním s file systémom** a potom sa skúšajúci chytí jednej podtémy a ide do hĺbky.
+> Čísla otázky sa medzi rokmi a programami menia (objavuje sa ako 7S, 4C, SWE4, DEV2, „novo 4.“ a pod.), ale obsah je konzistentný: **„Databázy / Relačné databázy.“** Veľmi často to začína **porovnaním s file systémom** a potom sa skúšajúci chytí jednej podtémy a ide do hĺbky.
 
 ### 14.1 Najčastejší scenár skúšania
 

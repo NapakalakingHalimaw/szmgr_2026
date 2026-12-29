@@ -6,17 +6,17 @@ Preklad poznámok z priečinka [`claude/`](../claude), ktorých členenie zodpov
 
 | Okruh | Poznámky | Kartičky |
 |---|---|---|
-| 1 Kvalita kódu | – | – |
-| 2 Softvérové inžinierstvo | – | – |
-| 3 Databázy | – | – |
-| 4 Počítačové siete | – | – |
-| 5 Distribuované systémy | – | – |
-| DEV 1 Programovanie a softvérový vývoj | – | – |
-| DEV 2 Analýza a návrh systémov | – | – |
+| 1 Kvalita kódu | [hotové](1-kvalita-kodu.md) | [hotové](flashcards/1-kvalita-kodu.md) |
+| 2 Softvérové inžinierstvo | [hotové](2-softverove-inzinierstvo.md) | [hotové](flashcards/2-softverove-inzinierstvo.md) |
+| 3 Databázy | [hotové](3-databazy.md) | [hotové](flashcards/3-databazy.md) |
+| 4 Počítačové siete | [hotové](4-pocitacove-siete.md) | [hotové](flashcards/4-pocitacove-siete.md) |
+| 5 Distribuované systémy | [hotové](5-distribuovane-systemy.md) | [hotové](flashcards/5-distribuovane-systemy.md) |
+| DEV 1 Programovanie a softvérový vývoj | [hotové](dev-1-programovanie-a-softverovy-vyvoj.md) | [hotové](flashcards/dev-1-programovanie-a-softverovy-vyvoj.md) |
+| DEV 2 Analýza a návrh systémov | [hotové](dev-2-analyza-a-navrh-systemov.md) | [hotové](flashcards/dev-2-analyza-a-navrh-systemov.md) |
 | DEV 3 Projektové riadenie | [hotové](dev-3-projektove-riadenie.md) | [hotové](flashcards/dev-3-projektove-riadenie.md) |
-| DEV 4 Spracovanie dát | – | – |
-| DEV 5 Bezpečný kód | – | – |
-| DEV 6 Používateľské rozhrania | – | – |
+| DEV 4 Spracovanie dát | [hotové](dev-4-spracovanie-dat.md) | [hotové](flashcards/dev-4-spracovanie-dat.md) |
+| DEV 5 Bezpečný kód | [hotové](dev-5-bezpecny-kod.md) | [hotové](flashcards/dev-5-bezpecny-kod.md) |
+| DEV 6 Používateľské rozhrania | [hotové](dev-6-pouzivatelske-rozhrania.md) | [hotové](flashcards/dev-6-pouzivatelske-rozhrania.md) |
 
 ## Pravidlá prekladu
 
