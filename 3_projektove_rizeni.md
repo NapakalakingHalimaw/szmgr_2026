@@ -371,7 +371,7 @@ Best practices pro **řízení IT služeb**:
 - G: Testování (4 dny, po F)
 
 **Kritická cesta:** A → B → D → F → G (23 dní)
-**Slack:** C a E mají 2 dny slack
+**Slack:** C a E mají společný slack 1 den (větev A → C → E → F → G trvá 22 dní)
 
 #### Příklad PERT odhadu
 
